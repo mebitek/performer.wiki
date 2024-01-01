@@ -19,8 +19,8 @@ Under Gate layout you can find 2 new layers:
   * TRIPLET -- sends gate for each third step, (1, 4, 7) creating triplet feel.
 
 you can quick access to repeat and repeat mode with this shortucts:
-      * Shift + RETRIG enables REPEAT layer
-      * Shift + LENGTH enables gate mode layer
+      * *Shift + RETRIG* enables REPEAT layer
+      * *Shift + LENGTH* enables gate mode layer
 
 * ## Gate negative offset
 this feature enables negative offsets for triggers/gates.
@@ -59,12 +59,12 @@ When entering the Random generator page a new seed is picked from the ones avail
 
 * ## Shape Improvements
 Open a curve track
-Select multiple steps (SHIFT + Sx)
-Hold SHIFT and turn the encoder to select a shape
+Select multiple steps (*SHIFT + S[1-16]*)
+Hold *SHIFT* and turn the *encoder* to select a shape
 The shape will be spread across the selected steps.
 
-Not holding SHIFT will result in the original behaviour - all selected steps are set to the same shape.
-While holding SHIFT with multiple steps selected, pressing the encoder will reverse the shape across the selected steps.
+Not holding *SHIFT* will result in the original behaviour - all selected steps are set to the same shape.
+While holding *SHIFT* with multiple steps selected, pressing the encoder will reverse the shape across the selected steps.
 
 * ## MIDI improvements
 This change improves MIDI integration of the performer.
@@ -110,7 +110,7 @@ One change that is not added as a setting is changing the footer UI elements (th
 In the track page now you can set the name of each track. When you init a project the tracks are named "Track n" by default.
 
 * ## Quick tie notes
-In the Note layer, gate page you can now easily create tied notes. select a step range by setting the first step and then the final step (shift + s1-s16). Then click page+16 to tie notes. It will set gate length to max (100%) except last selected step (50%) and set all created gate notes as first note selected.
+In the Note layer, gate page you can now easily create tied notes. select a step range by setting the first step and then the final step (*shift + s[1-16]*). Then click *page+16* to tie notes. It will set gate length to max (100%) except last selected step (50%) and set all created gate notes as first note selected.
 
 * ## Launchpad Follow Mode
 pressing button *6* access to follow mode for each track. Now the launchpad will follow the current position of the sequence spread up to 64 steps.
