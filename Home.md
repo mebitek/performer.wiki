@@ -1,0 +1,129 @@
+# Welcome to the performer wiki
+### firmaware version: **0.1.45**
+### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
+
+This documentation aims to describe all this custom firmware changes and improvements in front of the original 0.1.42 version.
+
+* ## Retrigger
+The Retrigger layer allows each gate signal to be retriggered multiple times, up to 8, within the duration of the step, allowing for faster gates and ratcheting effects. Retriggered notes are only output within the current Length of the step. This allows to output a burst of notes only at the beginning of the step. Retriggering can also be randomized using the Retrigger Probability layer.
+
+* ## Metropolis-like sequencing
+it implements a newgate layout mode with  steps repeats and few different gate modes like the feature of the Intellijel Metrpolis sequencer.
+This feature works only in Free track mode, so make sure your track Play Mode is set to "Free" under Track page.
+Under Gate layout you can find 2 new layers:
+      * REPEAT` which repeats current step x1 to x8 times
+      * REPEAT MODE` which is like a switch on metropolis that determines how to send gates
+               * EACH -- sends a gate for each step
+               * FIRST -- sends first gate and waits for N - 1 pulses
+               * ODD -- sends gate for each odd step (1, 3, 5)
+               * TRIPLET -- sends gate for each third step, (1, 4, 7) creating triplet feel.
+
+you can quick access to repeat and repeat mode with this shortucts:
+      * Shift + RETRIG enables REPEAT layer
+      * Shift + LENGTH enables gate mode layer
+
+* ## Gate negative offset
+this feature enables negative offsets for triggers/gates.
+General concept is to calculate next step on current tick to put negatively offsetted trigger closer to current tick in the queue.
+
+* ## Probability 
+When editing the note layer each probability parameter step (gate, retrig, lenght, note) has been set to 6.3% doubling the probability range
+
+* ## Curves
+some shapes has been added to the curve layer:
+      * ramp Up Half,
+      * ramp Down Half
+      * double Ramp Up Half,
+      * double Ramp Down Half
+      * expUpHalf
+      * expDownHalf
+      * doubleExpUpHalf
+      * doubleExpDownHalf
+      * logUpHalf
+      * logDownHalf
+      * doubleLogUpHalf
+      * doubleLogDownHalf
+      * smoothUpHalf
+      * smoothDownHalf
+      * doubleSmoothUpHalf
+      * doubleSmoothDownHalf
+ 
+* ## Toggle gate quick access
+When editing the Note layer you can toggle a gate from each page other that gate just double clicking on of the step buttons available.
+
+* ## CV out sustain on stop
+When the Performer is stopped, a NOTE track's CV output remains on the last CV value. If there's a sustain on the last note of a sequence and the final note is anything other than 0V, that last note will mantained with the last value upon STOP. This behaviour has been aligned to the Curve layer.
+
+* ## Random seed	
+When entering the Random generator page a new seed is picked from the ones availables (up to 1000). In this way each time you enter the page or initilize the random generator a new seed valus will be picked resulting in a faster random generator process.
+
+* ## Shape Improvements
+Open a curve track
+Select multiple steps (SHIFT + Sx)
+Hold SHIFT and turn the encoder to select a shape
+The shape will be spread across the selected steps.
+
+Not holding SHIFT will result in the original behaviour - all selected steps are set to the same shape.
+While holding SHIFT with multiple steps selected, pressing the encoder will reverse the shape across the selected steps.
+
+* ##MIDI improvements
+This change improves MIDI integration of the performer.
+
+###Program Change Messages
+The performer can now send and receive program change messages.
+
+Note:
+
+Program change messages must be enabled in the project settings
+Program change messages are only sent when changing all patterns to the same pattern (changing patterns individually will not trigger program change messages)
+Program change messages are currently always sent on channel 0
+Program change messages are sent slightly before the end of the sequence in sync mode (this allows the receiving hardware some time to acknowledge the program change request)
+
+###Always Sync Patterns
+Enabled in project settings. This isn't strictly a MIDI improvement, but it works well with program changes.
+
+When enabled, pattern changes are synced by default, rather than having to press SYNC before selecting a pattern.
+
+Not very exciting, but very useful for live performance when you want things to always be synced.
+
+* ## Noise Reduction
+
+The OLED screen that the performer uses is inherently noisy. It generates noise on the power bus, and also on its outputs, meaning any other module that is connected to the performer will pick up this noise (particularly VCOs & filters).
+
+It's not very noticeable, unless you amplify, compress or overdrive the output, but it's definitely there.
+
+The issue with some further information on the original original repository is https://github.com/westlicht/performer/issues/304.
+
+The problem is not entirely solvable by software (since it's a hardware issue), but basically the amount of noise is directly related to the pixels that are lit up on the OLED screen.
+
+This change provides some settings to reduce the noise as much as possible (I think I achieved around 20dB reduction).
+| Setting | Description |
+|---------|-------------|
+|Brightness|Reduces the overall brightness of the display. Lower brightness will reduce noise.|
+|Screensaver|Turns the screen off after the specified time, or "off" to disable. When the screen is off, the noise is completely gone. This is useful in a studio setting, when you'd like to record something completely noise-free.|
+|Wake mode|Determines when the screen should "wake up" from the screensaver. "always" will wake the screen on any key press. "required" allows the screen to stay off when performing tasks that don't really require the screen, e.g. modifying a sequence (since the LEDs describe the current sequence). This is also a pseudo "screen-less" mode for the sequencer, which can be nice :)|
+|Dim sequence|The sequence page is particularly noisy if a lot of steps are enabled from the steps currently displayed on-screen. With dim sequence on, the squares are slightly darker than normal, which reduces noise on the sequence page substantially.|
+
+One change that is not added as a setting is changing the footer UI elements (the text relating the the F keys) so that the active function is bold instead of highlighted. This reduces noise drastically.
+
+* ## Track names
+In the track page now you can set the name of each track. When you init a project the tracks are named "Track n" by default.
+
+* ## Quick tie notes
+In the Note layer, gate page you can now easily create tied notes. select a step range by setting the first step and then the final step (shift + s1-s16). Then click page+16 to tie notes. It will set gate length to max (100%) except last selected step (50%) and set all created gate notes as first note selected.
+
+* ## Launchpad Follow Mode
+pressing button *6* access to follow mode for each track. Now the launchpad will follow the current position of the sequence spread up to 64 steps.
+
+* ## Launchpad slide		
+When accessing the gate slide page the launchpad will show in yellow the active gate in the sequence and in green the current active slide.
+
+* ##  Solo perform	
+In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
+In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
+
+* ## Launchopad color theme	
+Access user settings *page+T8* -> settings a new option has been added: LP Style
+you can choose between:
+      * classic: current step: red, selected step: green, available step: yellow
+      * blue: current step: white, selected step: pink, available step: blue
