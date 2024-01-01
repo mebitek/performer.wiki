@@ -1,4 +1,4 @@
-# Welcome to the performer wiki
+# Welcome to the per|former wiki
 ### firmaware version: **0.1.45**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
