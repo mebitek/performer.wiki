@@ -66,10 +66,10 @@ The shape will be spread across the selected steps.
 Not holding SHIFT will result in the original behaviour - all selected steps are set to the same shape.
 While holding SHIFT with multiple steps selected, pressing the encoder will reverse the shape across the selected steps.
 
-* ##MIDI improvements
+* ## MIDI improvements
 This change improves MIDI integration of the performer.
 
-###Program Change Messages
+### Program Change Messages
 The performer can now send and receive program change messages.
 
 Note:
@@ -79,7 +79,7 @@ Program change messages are only sent when changing all patterns to the same pat
 Program change messages are currently always sent on channel 0
 Program change messages are sent slightly before the end of the sequence in sync mode (this allows the receiving hardware some time to acknowledge the program change request)
 
-###Always Sync Patterns
+### Always Sync Patterns
 Enabled in project settings. This isn't strictly a MIDI improvement, but it works well with program changes.
 
 When enabled, pattern changes are synced by default, rather than having to press SYNC before selecting a pattern.
