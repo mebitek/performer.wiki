@@ -13,10 +13,10 @@ This feature works only in Free track mode, so make sure your track Play Mode is
 Under Gate layout you can find 2 new layers:
 * REPEAT` which repeats current step x1 to x8 times
 * REPEAT MODE` which is like a switch on metropolis that determines how to send gates
-               * EACH -- sends a gate for each step
-               * FIRST -- sends first gate and waits for N - 1 pulses
-               * ODD -- sends gate for each odd step (1, 3, 5)
-               * TRIPLET -- sends gate for each third step, (1, 4, 7) creating triplet feel.
+  * EACH -- sends a gate for each step
+  * FIRST -- sends first gate and waits for N - 1 pulses
+  * ODD -- sends gate for each odd step (1, 3, 5)
+  * TRIPLET -- sends gate for each third step, (1, 4, 7) creating triplet feel.
 
 you can quick access to repeat and repeat mode with this shortucts:
       * Shift + RETRIG enables REPEAT layer
@@ -31,22 +31,22 @@ When editing the note layer each probability parameter step (gate, retrig, lengh
 
 * ## Curves
 some shapes has been added to the curve layer:
-      * ramp Up Half,
-      * ramp Down Half
-      * double Ramp Up Half,
-      * double Ramp Down Half
-      * expUpHalf
-      * expDownHalf
-      * doubleExpUpHalf
-      * doubleExpDownHalf
-      * logUpHalf
-      * logDownHalf
-      * doubleLogUpHalf
-      * doubleLogDownHalf
-      * smoothUpHalf
-      * smoothDownHalf
-      * doubleSmoothUpHalf
-      * doubleSmoothDownHalf
+* ramp Up Half,
+* ramp Down Half
+* double Ramp Up Half,
+* double Ramp Down Half
+* expUpHalf
+* expDownHalf
+* doubleExpUpHalf
+* doubleExpDownHalf
+* logUpHalf
+* logDownHalf
+* doubleLogUpHalf
+* doubleLogDownHalf
+* smoothUpHalf
+* smoothDownHalf
+* doubleSmoothUpHalf
+* doubleSmoothDownHalf
  
 * ## Toggle gate quick access
 When editing the Note layer you can toggle a gate from each page other that gate just double clicking on of the step buttons available.
