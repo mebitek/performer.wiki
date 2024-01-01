@@ -11,8 +11,8 @@ The Retrigger layer allows each gate signal to be retriggered multiple times, up
 it implements a newgate layout mode with  steps repeats and few different gate modes like the feature of the Intellijel Metrpolis sequencer.
 This feature works only in Free track mode, so make sure your track Play Mode is set to "Free" under Track page.
 Under Gate layout you can find 2 new layers:
-      - REPEAT` which repeats current step x1 to x8 times
-      - REPEAT MODE` which is like a switch on metropolis that determines how to send gates
+*REPEAT` which repeats current step x1 to x8 times
+*REPEAT MODE` which is like a switch on metropolis that determines how to send gates
                * EACH -- sends a gate for each step
                * FIRST -- sends first gate and waits for N - 1 pulses
                * ODD -- sends gate for each odd step (1, 3, 5)
