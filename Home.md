@@ -115,7 +115,7 @@ When accessing the gate slide page the launchpad will show in yellow the active 
 In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
 In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
 
-* ## Launchopad color theme	
+* ## Launchpad color theme	
 Access user settings *page+T8* -> settings: a new option has been added: LP Style
 you can choose between:
       * classic: current step: red, selected step: green, available step: yellow
