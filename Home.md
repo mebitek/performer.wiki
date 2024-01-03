@@ -8,7 +8,7 @@ This documentation aims to describe all this custom firmware changes and improve
 The Retrigger layer allows each gate signal to be retriggered multiple times, up to 8, within the duration of the step, allowing for faster gates and ratcheting effects. Retriggered notes are only output within the current Length of the step. This allows to output a burst of notes only at the beginning of the step. Retriggering can also be randomized using the Retrigger Probability layer.
 
 * ## Metropolis-like sequencing
-it implements a newgate layout mode with  steps repeats and few different gate modes like the feature of the Intellijel Metrpolis sequencer.
+it implements a new gate layout mode with  steps repeats and few different gate modes like the feature of the Intellijel Metrpolis sequencer.
 This feature works only in Free track mode, so make sure your track Play Mode is set to "Free" under Track page.
 Under Gate layout you can find 2 new layers:
 * REPEAT` which repeats current step x1 to x8 times
