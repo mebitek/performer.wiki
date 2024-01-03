@@ -1,5 +1,5 @@
 # Welcome to the per|former wiki
-### firmaware version: **0.1.45**
+### firmaware version: **0.1.45-2**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
 This documentation aims to describe all this custom firmware changes and improvements in front of the original 0.1.42 version.
@@ -79,13 +79,6 @@ Program change messages are only sent when changing all patterns to the same pat
 Program change messages are currently always sent on channel 0
 Program change messages are sent slightly before the end of the sequence in sync mode (this allows the receiving hardware some time to acknowledge the program change request)
 
-### Always Sync Patterns
-Enabled in project settings. This isn't strictly a MIDI improvement, but it works well with program changes.
-
-When enabled, pattern changes are synced by default, rather than having to press SYNC before selecting a pattern.
-
-Not very exciting, but very useful for live performance when you want things to always be synced.
-
 * ## Noise Reduction
 
 The OLED screen that the performer uses is inherently noisy. It generates noise on the power bus, and also on its outputs, meaning any other module that is connected to the performer will pick up this noise (particularly VCOs & filters).
@@ -123,7 +116,27 @@ In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is 
 In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
 
 * ## Launchopad color theme	
-Access user settings *page+T8* -> settings a new option has been added: LP Style
+Access user settings *page+T8* -> settings: a new option has been added: LP Style
 you can choose between:
       * classic: current step: red, selected step: green, available step: yellow
       * blue: current step: white, selected step: pink, available step: blue
+
+* ## Launchpad circuit style note editor
+Access user settings *page+T8* -> settings: a new option has been added: LP note style
+you can choose between:
+      * classic: default performer note editor
+      * circuit: novation cirtcuit based note editor
+the circuit note editor has three section:
+     * rows 1-2: rapresents the gate layout
+     * rows 4-5: a virtual keyboard
+     * row 7: octave switch
+
+you can enter gates just clicking on steps on rows 1-2. the already present note will be preserved
+if you press a keyboard note (rows 4-5) and click on rows 1-2 a gate will be added and the pressed key will be set
+you can choose the octave in the row 7 and the keyboard will be shifted by it as the notes you will enter. 
+
+* ## Pattern launch
+Access user settings *page+T8* -> setting: a new option has been added: Pattern change
+you can choose between:
+     * immediate: it is the default behaviour.
+     * synced: it switches immediate and synced. it means that by default the pattern will be changed as synced and if you want to run it as immediate you need to press the sync modifier and the pattern you want to switch
