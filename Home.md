@@ -105,15 +105,21 @@ In the track page now you can set the name of each track. When you init a projec
 * ## Quick tie notes
 In the Note layer, gate page you can now easily create tied notes. select a step range by setting the first step and then the final step (*shift + s[1-16]*). Then click *page+16* to tie notes. It will set gate length to max (100%) except last selected step (50%) and set all created gate notes as first note selected.
 
+* ## Pattern launch
+Access user settings *page+T8* -> setting: a new option has been added: Pattern change
+you can choose between:
+     * immediate: it is the default behaviour.
+     * synced: it switches immediate and synced. it means that by default the pattern will be changed as synced and if you want to run it as immediate you need to press the sync modifier and the pattern you want to switch
+
+* ##  Solo perform	
+In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
+In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
+
 * ## Launchpad Follow Mode
 pressing button *6* access to follow mode for each track. Now the launchpad will follow the current position of the sequence spread up to 64 steps.
 
 * ## Launchpad slide		
 When accessing the gate slide page the launchpad will show in yellow the active gate in the sequence and in green the current active slide.
-
-* ##  Solo perform	
-In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
-In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
 
 * ## Launchpad color theme	
 Access user settings *page+T8* -> settings: a new option has been added: LP Style
@@ -134,9 +140,3 @@ the circuit note editor has three section:
 you can enter gates just clicking on steps on rows 1-2. the already present note will be preserved
 if you press a keyboard note (rows 4-5) and click on rows 1-2 a gate will be added and the pressed key will be set
 you can choose the octave in the row 7 and the keyboard will be shifted by it as the notes you will enter. 
-
-* ## Pattern launch
-Access user settings *page+T8* -> setting: a new option has been added: Pattern change
-you can choose between:
-     * immediate: it is the default behaviour.
-     * synced: it switches immediate and synced. it means that by default the pattern will be changed as synced and if you want to run it as immediate you need to press the sync modifier and the pattern you want to switch
