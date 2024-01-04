@@ -1,5 +1,5 @@
 # Welcome to the per|former wiki
-### firmaware version: **0.1.45-2**
+### firmaware version: **0.1.46**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
 This documentation aims to describe all this custom firmware changes and improvements in front of the original 0.1.42 version.
