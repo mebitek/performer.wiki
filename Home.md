@@ -15,8 +15,12 @@ Under Gate layout you can find 2 new layers:
 * REPEAT MODE: which is like a switch on metropolis that determines how to send gates
   * EACH -- sends a gate for each step
   * FIRST -- sends first gate and waits for N - 1 pulses
+  * LAST -- wait for N - 1 pulses and send last gate
+  * MIDDLE -- wait for N-1/2 pulses, send gate and wait again for N-1/2 pulses
   * ODD -- sends gate for each odd step (1, 3, 5)
+  * EVEN -- sends gate for each even step (2,4,6)
   * TRIPLET -- sends gate for each third step, (1, 4, 7) creating triplet feel.
+  * RANDOM -- choose between all modes every time the gate is triggered
 
 you can quick access to repeat and repeat mode with this shortucts:
       * *Shift + RETRIG* enables REPEAT layer
@@ -47,7 +51,11 @@ some shapes has been added to the curve layer:
 * smoothDownHalf
 * doubleSmoothUpHalf
 * doubleSmoothDownHalf
- 
+* Reverse triangle
+* Reverse bell
+* ExpUp2x
+* ExpUp3x
+* ExpUp4x 
 * ## Toggle gate quick access
 When editing the Note layer you can toggle a gate from each page other that gate just double clicking on of the step buttons available.
 
@@ -114,6 +122,18 @@ you can choose between:
 * ##  Solo perform	
 In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
 In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
+
+* ## Perform Tempo
+In perform mode turning the encoder results in tempo change. clicking the encoder the tempo set in the project page will be restored.
+
+* ## Steps Layout rearrangment
+In steps layout turning the encoder will cycle through available layers of the selected tab. 
+Slide has been moved to note tab
+Steps repeats and steps mode have been moved to retrigger tab
+
+* ## Song
+in User settings there is an option to sync the song play when you start the mastar clock. works also in slave mode.
+Access user settings *page+T8* -> settings: a new option has been added: Sync song
 
 * ## Launchpad Follow Mode
 pressing button *6* access to follow mode for each track. Now the launchpad will follow the current position of the sequence spread up to 64 steps.
