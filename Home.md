@@ -4,7 +4,7 @@
 
 This wiki aims to summary all this custom firmware changes and improvements in front of the original 0.1.42 version.
 
-### [full updated documentation](https://mebitek.github.io/manual/)
+### [full updated documentation](https://mebitek.github.io/performer/manual)
 
 * ## Retrigger
 The Retrigger layer allows each gate signal to be retriggered multiple times, up to 8, within the duration of the step, allowing for faster gates and ratcheting effects. Retriggered notes are only output within the current Length of the step. This allows to output a burst of notes only at the beginning of the step. Retriggering can also be randomized using the Retrigger Probability layer.
