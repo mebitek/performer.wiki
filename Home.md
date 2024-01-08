@@ -2,7 +2,9 @@
 ### firmaware version: **0.1.46**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
-This documentation aims to describe all this custom firmware changes and improvements in front of the original 0.1.42 version.
+This wiki aims to summary all this custom firmware changes and improvements in front of the original 0.1.42 version.
+
+[full updated docuemntation](https://mebitek.github.io/manual/)
 
 * ## Retrigger
 The Retrigger layer allows each gate signal to be retriggered multiple times, up to 8, within the duration of the step, allowing for faster gates and ratcheting effects. Retriggered notes are only output within the current Length of the step. This allows to output a burst of notes only at the beginning of the step. Retriggering can also be randomized using the Retrigger Probability layer.
