@@ -1,5 +1,5 @@
 # Welcome to the per|former wiki
-### firmaware version: **0.1.46**
+### firmaware version: **0.1.47**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
 This wiki aims to summary all this custom firmware changes and improvements in front of the original 0.1.42 version.
@@ -65,7 +65,7 @@ When editing the Note layer you can toggle a gate from each page other that gate
 When the Performer is stopped, a NOTE track's CV output remains on the last CV value. If there's a sustain on the last note of a sequence and the final note is anything other than 0V, that last note will mantained with the last value upon STOP. This behaviour has been aligned to the Curve layer.
 
 * ## Random seed	
-When entering the Random generator page a new seed is picked from the ones availables (up to 1000). In this way each time you enter the page or initilize the random generator a new seed valus will be picked resulting in a faster random generator process.
+On init context menu action a random seed will be picked. In this way each time you initilize the random generator a new seed valus will be picked resulting in a faster random generator process.
 
 * ## Shape Improvements
 Open a curve track
@@ -121,6 +121,15 @@ you can choose between:
      * immediate: it is the default behaviour.
      * synced: it switches immediate and synced. it means that by default the pattern will be changed as synced and if you want to run it as immediate you need to press the sync modifier and the pattern you want to switch
 
+* ## Pattern Follow
+you can cycle with page+s16 between pattern follow modes: off, display, launchpad, display + launchpad
+
+* ## Pattern chain shortcut
+To create a pattern chain from the _pattern_ page, simply hold `S[1-16]` for the first pattern and press `S[1-16]` for the second pattern.
+
+* ## Scale changes
+now to select a scale you need to press the encoder. in this way you can switch between scale without affecting the current sequence. When you switch a scale the sequence notes will be calculated based on the previous scale: if in the previous scale a note is present in the new scale it will be preserved. if it is not present the nearest note will be picked.
+
 * ##  Solo perform	
 In perform mode pressing *shift+T[1-8]* toggle the solo mode. Once the track is in solo mode pressing again *Shift+T[1-8]* will toggle the solo mode resulting in a all track unmute. 
 In launchpad holding button *8* and pressing *A-H* will result in a toggle solo operation as described above.
@@ -140,6 +149,9 @@ Access user settings *page+T8* -> settings: a new option has been added: Sync so
 * ## Launchpad Follow Mode
 pressing button *6* access to follow mode for each track. Now the launchpad will follow the current position of the sequence spread up to 64 steps.
 
+* ## Launchpad follow pattern when in song mode
+now the launchpad will visualize the current palying pattern if the performer is in song mode.
+
 * ## Launchpad slide		
 When accessing the gate slide page the launchpad will show in yellow the active gate in the sequence and in green the current active slide.
 
@@ -158,6 +170,8 @@ the circuit note editor has three section:
      * rows 1-2: rapresents the gate layout
      * rows 4-5: a virtual keyboard
      * row 7: octave switch
+
+now supporst scale visualization.
 
 you can enter gates just clicking on steps on rows 1-2. the already present note will be preserved
 if you press a keyboard note (rows 4-5) and click on rows 1-2 a gate will be added and the pressed key will be set
