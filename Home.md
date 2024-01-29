@@ -1,10 +1,24 @@
 # Welcome to the per|former wiki
-### firmaware version: **0.1.47**
+### firmaware version: **0.1.48**
 ### original documentation [**0.1.42**](https://westlicht.github.io/performer/manual/)
 
 This wiki aims to summary all this custom firmware changes and improvements in front of the original 0.1.42 version.
 
 ### [full updated documentation](https://mebitek.github.io/performer/manual)
+
+* ## Selection improvements
+In note editor select some steps, use `page`+[next|prev]` to move in the sequence
+When INIT a sequence only seleted steps will be reset. When nothing is selected, all the sequence will be initialized
+You can apply random generator to just selected steps
+
+* ## Undo Function
+Click `page+s7` to unndo you last sequence modification
+
+* ## Curve playback
+Now when the sequence is playing backwards (backwards, ping pong, pendolum etc) also the curve step are played in reverse mode
+
+* ## Bypass Scale
+A new layer has been introduced: Bypass scale. If active  per step you can select any note of 12 chromatic scale also if you select a specific scale.
 
 * ## Retrigger
 The Retrigger layer allows each gate signal to be retriggered multiple times, up to 8, within the duration of the step, allowing for faster gates and ratcheting effects. Retriggered notes are only output within the current Length of the step. This allows to output a burst of notes only at the beginning of the step. Retriggering can also be randomized using the Retrigger Probability layer.
